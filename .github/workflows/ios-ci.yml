@@ -101,7 +101,7 @@ jobs:
         find . -name "*.xml" -o -name "*test*" -type f | head -10
         
     - name: Generate Test Report
-      uses: dorny/test-reporter@v1
+      uses: dorny/test-reporter@v2
       if: (success() || failure()) && hashFiles('test-results.xml') != ''
       with:
         name: iOS Test Results
