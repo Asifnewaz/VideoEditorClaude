@@ -357,7 +357,7 @@ jobs:
           -exportOptionsPlist ExportOptions.plist
           
     - name: Upload to App Store Connect
-      uses: apple-actions/upload-testflight-build@v1
+      uses: apple-actions/upload-testflight-build@v3
       with:
         app-path: build/VEClaude.ipa
         issuer-id: ${{ secrets.APPSTORE_ISSUER_ID }}
