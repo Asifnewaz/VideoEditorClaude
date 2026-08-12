@@ -1,3 +1,5 @@
+
+
 # VideoEditorClaude
 
 A professional iOS video timeline editor built with Swift and UIKit, featuring haptic feedback and real-time video trimming capabilities.
@@ -74,6 +76,7 @@ VEClaude/
 - iOS 13.0+ / macOS 10.15+
 - Xcode 12.0+
 - Swift 5.0+
+- SwiftLint (configured via `.swiftlint.yml`)
 
 ### Installation
 1. Clone the repository:
